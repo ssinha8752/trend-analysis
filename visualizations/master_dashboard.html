@@ -1,0 +1,53 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Retail Customer Behavior Dashboard</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; padding: 20px; background: #f5f7fb; }
+        h1 { color: #1a2744; text-align: center; margin-bottom: 10px; }
+        .subtitle { text-align: center; color: #666; margin-bottom: 30px; }
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(600px, 1fr)); gap: 25px; }
+        .chart-container { background: white; border-radius: 12px; padding: 15px; box-shadow: 0 2px 8px rgba(0,0,0,0.1); }
+        iframe { width: 100%; height: 550px; border: none; }
+        .full-width { grid-column: 1 / -1; }
+        .kpi-row { display: flex; justify-content: space-around; margin-bottom: 30px; flex-wrap: wrap; }
+        .kpi-card { background: white; border-radius: 12px; padding: 20px; text-align: center; min-width: 150px; margin: 10px; box-shadow: 0 2px 8px rgba(0,0,0,0.1); }
+        .kpi-value { font-size: 28px; font-weight: bold; color: #1a2744; }
+        .kpi-label { font-size: 14px; color: #666; margin-top: 8px; }
+        footer { text-align: center; margin-top: 40px; padding: 20px; color: #999; }
+    </style>
+</head>
+<body>
+    <h1>🛍️ Retail Customer Behavior Dashboard</h1>
+    <div class="subtitle">How to leverage consumer shopping data → identify trends, improve engagement, optimize marketing & product strategies</div>
+    
+    <div class="kpi-row">
+        <div class="kpi-card"><div class="kpi-value">$233,081</div><div class="kpi-label">Total Revenue</div></div>
+        <div class="kpi-card"><div class="kpi-value">$60</div><div class="kpi-label">Avg Order Value</div></div>
+        <div class="kpi-card"><div class="kpi-value">3.8/5</div><div class="kpi-label">Avg Review Rating</div></div>
+        <div class="kpi-card"><div class="kpi-value">$2,087</div><div class="kpi-label">Customer CLV</div></div>
+        <div class="kpi-card"><div class="kpi-value">98%</div><div class="kpi-label">Repeat Purchase Rate</div></div>
+        <div class="kpi-card"><div class="kpi-value">27%</div><div class="kpi-label">Subscribers</div></div>
+    </div>
+    
+    <div class="grid">
+        <div class="chart-container"><iframe src="visualizations/2_revenue_by_season.html"></iframe></div>
+        <div class="chart-container"><iframe src="visualizations/3_avg_purchase_by_category.html"></iframe></div>
+        <div class="chart-container"><iframe src="visualizations/4_discount_impact.html"></iframe></div>
+        <div class="chart-container"><iframe src="visualizations/5_rating_vs_purchase.html"></iframe></div>
+        <div class="chart-container"><iframe src="visualizations/6_clv_by_tier.html"></iframe></div>
+        <div class="chart-container"><iframe src="visualizations/7_payment_methods.html"></iframe></div>
+        <div class="chart-container"><iframe src="visualizations/8_seasonal_heatmap.html"></iframe></div>
+        <div class="chart-container"><iframe src="visualizations/9_shipping_impact.html"></iframe></div>
+        <div class="chart-container"><iframe src="visualizations/10_age_group_stack.html"></iframe></div>
+        <div class="chart-container"><iframe src="visualizations/11_subscription_impact.html"></iframe></div>
+        <div class="chart-container"><iframe src="visualizations/12_top_locations.html"></iframe></div>
+        <div class="chart-container"><iframe src="visualizations/13_frequency_distribution.html"></iframe></div>
+        <div class="chart-container"><iframe src="visualizations/14_category_revenue.html"></iframe></div>
+        <div class="chart-container full-width"><iframe src="visualizations/16_discount_by_category.html" style="height:500px;"></iframe></div>
+        <div class="chart-container full-width"><iframe src="visualizations/17_correlation_heatmap.html" style="height:500px;"></iframe></div>
+    </div>
+    <footer>Interactive Dashboard | Hover over charts for details | Data: 3900 customer transactions</footer>
+</body>
+</html>
