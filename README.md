@@ -1,1 +1,2 @@
-# Power BI Projects
+# Customer Behavior - Trend Analysis
+
